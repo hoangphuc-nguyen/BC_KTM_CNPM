@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Chủ</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffe6f0;
+            color: #333;
+        }
+
+        .header {
+            background-color: #d8a7d8;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header nav a {
+            color: white;
+            margin-left: 15px;
+            text-decoration: none;
+        }
+
+        .header nav a:hover {
+            text-decoration: underline;
+        }
+
+        .logo {
+            font-size: 50px;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            background-color: #d8a7d8;
+        }
+
+        .search-bar {
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+            background-color: #d8a7d8;
+        }
+
+        .search-bar input {
+            padding: 5px;
+            width: 200px;
+        }
+
+        .categories {
+            display: flex;
+            justify-content: center;
+            background-color: #d8a7d8;
+            padding: 10px;
+            color: white;
+        }
+
+        .categories a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+
+        .categories a:hover {
+            text-decoration: underline;
+        }
+
+        .discount {
+            text-align: center;
+            padding: 10px;
+            background-color: #ffe6f0;
+            color: #d81b60;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            padding: 20px;
+            background-color: #ffe6f0;
+        }
+
+        .product {
+            text-align: center;
+        }
+
+        .product img {
+            width: 100%;
+            height: auto;
+        }
+
+        .product p {
+            color: red;
+            margin: 5px 0;
+        }
+
+        .product button {
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+
+        .product button:hover {
+            background-color: #b30000;
+        }
+
+        .footer {
+            background-color: #d8a7d8;
+            padding: 10px;
+            text-align: center;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <nav>
+            <a href="#">Tài khoản</a>
+            <a href="#">Giỏ hàng</a>
+            <a href="#">Thanh toán</a>
+        </nav>
+    </div>
+    <div class="product">
+        <img src="images/shop-hoa-tuoi-flowercorner-logo.png.webp">
+
+    </div>
+
+    <div class="search-bar">
+        <input type="text" placeholder="Tìm kiếm...">
+    </div>
+    <div class="categories">
+        <a href="#">HOA SINH NHẬT</a>
+        <a href="#">HOA KHAI TRƯƠNG</a>
+        <span>HOA TƯƠI GIẢM 30%</span>
+    </div>
+    <div class="discount">Cảm ơn bạn đã lựa chọn chúng tôi</div>
+    <div class="products">
+        <div class="product">
+            <img src="images/bo-hoa-dong-tien-do-uoc-vong.jpg.webp" alt="Hoa 1">
+            <p>Đồng tiền: 380,000VNĐ</p>
+            <button>Đặt Hàng</button>
+        </div>
+        <div class="product">
+            <img src="images/bo-hoa--huong-duong-toa-nang.jpg.webp" alt="Hoa 2">
+            <p>Hướng dương: 400,000VNĐ</p>
+            <button>Đặt Hàng</button>
+        </div>
+        <div class="product">
+            <img src="images/bo-hoa-hong-vang-12-bong.jpg.webp" alt="Hoa 3">
+            <p>Hồng vàng: 450,000VNĐ</p>
+            <button>Đặt Hàng</button>
+        </div>
+        <div class="product">
+            <img src="images/bo-thach-thao-tim-hen-uoc.jpg.webp" alt="Hoa 4">
+            <p>Thạch thảo tím: 470,000VNĐ</p>
+            <button>Đặt Hàng</button>
+        </div>
+        <div class="product">
+            <img src="images/bo-hoa-thach-thao-trang-thanh-tu.jpg.webp" alt="Hoa 5">
+            <p>Thạch thảo trắng: 460,000VNĐ</p>
+            <button>Đặt Hàng</button>
+        </div>
+        <div class="product">
+            <img src="images/bo-hoa-nang-moi-tu-cau-xanh.jpg.webp" alt="Hoa 6">
+            <p>Tú cầu xanh: 390,000VNĐ</p>
+            <button>Đặt Hàng</button>
+        </div>
+        <div class="product">
+            <img src="images/NEWBOUQUET_082.jpg.webp" alt="Hoa 7">
+            <p>Lavender: 5000,000VNĐ</p>
+            <button>Đặt Hàng</button>
+        </div>
+        <div class="product">
+            <img src="images/bo-hoa-hong-sweetie.jpg.webp" alt="Hoa 8">
+            <p>Hoa hồng: 480,000VNĐ</p>
+            <button>Đặt Hàng</button>
+        </div>
+    </div>
+    
+</body>
+
+</html>
